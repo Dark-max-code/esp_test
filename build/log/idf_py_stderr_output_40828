@@ -1,0 +1,14 @@
+Command: ninja all
+CMake Error:
+  Running
+
+   'E:/ESPIDF/Espressif/tools/ninja/1.12.1/ninja.exe' '-C' 'E:/ESP_Test/esp_test/build' '-t' 'restat' 'build.ninja'
+
+  failed with:
+
+   ninja: error: failed recompaction: Permission denied
+
+
+
+CMake Generate step failed.  Build files cannot be regenerated correctly.
+ninja: error: rebuilding 'build.ninja': subcommand failed

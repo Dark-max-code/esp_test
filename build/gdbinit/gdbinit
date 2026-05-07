@@ -1,0 +1,2 @@
+source E:/ESP_Test/esp_test/build/gdbinit/symbols
+source E:/ESP_Test/esp_test/build/gdbinit/connect
